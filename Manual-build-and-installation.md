@@ -1,5 +1,3 @@
-## Manual
-
 In order to build the source code, you need Meson and Ninja build tools.
 
 1. Create a working directory
