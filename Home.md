@@ -3,6 +3,6 @@ This repo contains the Wobbly windows logic split out from Compiz patched for Gn
 In this wiki you can find the instructions to build the source code:
 - [Manual build with meson and ninja](https://github.com/hermes83/libanimation/wiki/1.---Manual-build)
 - [Ubuntu (18.04 and 20.04) or Debian (10.4)](https://github.com/hermes83/libanimation/wiki/2.-Ubuntu-or-Debian-based)
-- Arch
+- [Arch](https://github.com/hermes83/libanimation/wiki/3.-Arch)
 - Fedora (22)
 - Opensuse (LEAP 15.2)
