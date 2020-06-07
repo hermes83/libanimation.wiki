@@ -1,9 +1,6 @@
-libanimation for gnome-shell
-=========
+This repo contains the Wobbly windows logic split out from Compiz patched for Gnome Shell.
 
-Wobbly windows logic split out from Compiz (Gnome Shell patched version).
-
-Following the instructions to build the source code:
+In this wiki you can find the instructions to build the source code:
 - Manual build with meson and ninja
 - Ubuntu (18.04 and 20.04) or Debian (10.4)
 - Arch
