@@ -4,5 +4,5 @@ In this wiki you can find the instructions to build the source code:
 - [Manual build with meson and ninja](https://github.com/hermes83/libanimation/wiki/1.---Manual-build)
 - [Ubuntu (18.04 and 20.04) or Debian (10.4)](https://github.com/hermes83/libanimation/wiki/2.-Ubuntu-or-Debian-based)
 - [Arch](https://github.com/hermes83/libanimation/wiki/3.-Arch)
-- Fedora (22)
-- Opensuse (LEAP 15.2)
+- [Fedora (22)](https://github.com/hermes83/libanimation/wiki/4.-Fedora)
+- [Opensuse (LEAP 15.2)](https://github.com/hermes83/libanimation/wiki/5.-Opensuse)
