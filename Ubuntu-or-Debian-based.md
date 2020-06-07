@@ -1,5 +1,3 @@
-## Ubuntu or Debian based
-
 1. Create a working directory
 
 ```bash
